@@ -1,0 +1,21 @@
+name,age,height_cm,overall_rating,potential,preferred_foot,national_team,posicao,valor_milhoes,evolucao
+L. Messi,31,170.18,94,94,Left,Argentina,CF,110.5,0
+E. Cavani,32,185.42,89,89,Right,Uruguay,ST,60.0,0
+Sergio Busquets,30,187.96,89,89,Right,Spain,CDM,51.5,0
+S. Agüero,30,172.72,89,89,Right,Argentina,ST,64.5,0
+P. Dybala,25,183.51500000000004,89,94,Left,Argentina,CAM,89.0,5
+M. Salah,26,175.26,89,90,Left,Egypt,RW,78.5,1
+A. Griezmann,27,175.26,89,90,Left,France,CF,78.0,1
+M. Neuer,32,193.04,89,89,Right,Germany,GK,38.0,0
+T. Courtois,26,198.12,89,90,Left,Belgium,GK,53.5,1
+M. ter Stegen,26,187.96,89,92,Right,Germany,GK,58.0,3
+C. Eriksen,27,183.51500000000004,88,89,Right,Denmark,CAM,69.5,1
+P. Pogba,25,190.5,88,91,Right,France,CM,73.0,3
+L. Insigne,27,162.56,88,88,Right,Italy,LW,62.0,0
+V. van Dijk,27,193.04,88,90,Right,Netherlands,CB,59.5,2
+K. Mbappé,20,183.51500000000004,88,95,Right,France,RW,81.0,7
+K. Koulibaly,27,187.96,88,91,Right,Sem seleção,CB,60.0,3
+Fernandinho,33,183.51500000000004,87,87,Right,Sem seleção,CDM,20.5,0
+G. Higuaín,31,185.42,87,87,Right,Sem seleção,ST,48.5,0
+I. Rakitić,30,182.88,87,87,Right,Sem seleção,CM,46.5,0
+M. Škriniar,24,187.96,86,93,Right,Sem seleção,CB,53.5,7
